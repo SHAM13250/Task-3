@@ -1,0 +1,13 @@
+Tool Used: Nessus Essentials
+Target: 127.0.0.1 (Localhost)
+Scan Type: Full Vulnerability Scan
+Scan Duration: ~45 minutes
+Total Vulnerabilities Found: 6
+
+Critical: 1
+
+High: 2
+
+Medium: 2
+
+Low: 1
